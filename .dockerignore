@@ -1,0 +1,17 @@
+**/node_modules
+**/__pycache__
+**/*.pyc
+.git
+.venv*
+data
+runs
+dist
+notebooks
+report
+kaggle
+apps/web/dist
+apps/web/public/ort
+apps/web/public/models
+*.db
+.env
+RULES.md
